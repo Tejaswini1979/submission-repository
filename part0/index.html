@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack Open - Part 0</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Full Stack Example App</h1>
+    <p id="noteCount">number of notes created 0</p>
+    <a href="#" id="notesLink">notes</a>
+    <img src="https://via.placeholder.com/200" alt="placeholder" width="200" />
+
+    <h2>HTML Forms Example</h2>
+    <form id="noteForm" action="/new_note" method="POST">
+      <div>
+        <label for="noteInput">Create a new note:</label>
+        <input type="text" id="noteInput" name="note" placeholder="Write a note..." />
+      </div>
+      <div>
+        <button type="submit">Save</button>
+      </div>
+    </form>
+
+    <div id="notesContainer">
+      <h2>Notes</h2>
+      <ul id="notesList" class="notes"></ul>
+    </div>
+
+    <div id="spaSection">
+      <h2>Single Page App Version</h2>
+      <form id="spaForm">
+        <div>
+          <input type="text" id="spaNoteInput" placeholder="Write a note..." />
+        </div>
+        <div>
+          <button type="submit">Save (SPA)</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
